@@ -20,6 +20,7 @@ if os.environ.get("CIVIS_API_KEY"):
 @api_blueprint.route("/fruits", methods=["GET"])
 def list_fruits():
     favorite_fruit = os.environ.get("FLASK_DEMO_FAVORITE_FRUIT_PASSWORD")
+    print(os.environ)
 
     data = [
         {
